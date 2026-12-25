@@ -23,3 +23,7 @@ data/
 .idea/
 .DS_Store
 Thumbs.db
+
+# Archivos privados de trabajo (nunca subir)
+CLAUDE.local.md
+.private/
