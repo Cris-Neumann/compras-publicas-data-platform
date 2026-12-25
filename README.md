@@ -1,7 +1,7 @@
 <h1 align="center">Compras Públicas Data Platform</h1>
 
 <p align="center">
-Plataforma de datos construida paso a paso con datos reales de <b>compras públicas de Chile</b>
+Plataforma de datos construida por etapas con datos reales de <b>compras públicas de Chile</b>
 (API de Mercado Público). Es <b>100 % local y open source</b>: sin nube de pago.
 </p>
 
