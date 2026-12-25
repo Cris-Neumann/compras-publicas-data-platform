@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Caches de herramientas
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Secretos y configuración local (nunca subir)
+.env
+
+# Datos generados por el pipeline (no se suben a git)
+data/
+*.duckdb
+*.parquet
+
+# Editores y sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
